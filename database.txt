@@ -1,0 +1,21 @@
+101;Ivan;Ivanovych;Ivanov;1985-05-12;2024-01-20;Ukraine;Theft;Red;Vanya;Kyiv;182;75.5;1;0
+102;John;Michael;Doe;1990-02-15;2023-11-10;USA;Fraud;Blue;Johnny;New York;175;80;1;1
+103;Maria;Garcia;Lopez;1978-10-30;2022-05-15;Spain;Smuggling;Red;Mar;Madrid;165.5;55;1;0
+104;Hans;Ulrich;Schmidt;1965-03-22;2024-02-01;Germany;Cybercrime;Yellow;Hacker;Berlin;190;95;1;0
+105;Ali;Hassan;Bakir;1988-07-07;2023-01-12;Egypt;Robbery;Red;Falcon;Cairo;178.5;82;2;0
+106;Yuki;Tanaka;Sato;1995-12-01;2021-08-19;Japan;Forgery;Blue;Artist;Tokyo;160;50;1;1
+107;Danylo;Olexiyovych;Porokh;1970-05-05;2023-12-25;Ukraine;Bribery;Red;Candy;Lviv;185;105;1;0
+108;Luc;Jean;Dubois;1982-11-11;2020-04-30;France;Homicide;Red;Wolf;Paris;183;88;0;0
+109;Elena;Petrovna;Sidorova;1992-06-18;2023-09-05;Bulgaria;Narcotics;Green;Lena;Sofia;170;60;1;1
+110;Marco;Antonio;Rossi;1980-04-04;2022-12-12;Italy;Extortion;Yellow;Tony;Rome;176;79;1;0
+111;Sven;Gunnar;Eriksson;1975-01-25;2023-03-14;Sweden;Theft;Blue;Viking;Stockholm;192.5;98;1;0
+112;Liam;James;O'Connor;1987-09-09;2024-03-01;Ireland;Assault;Red;Lucky;Dublin;177;74;1;1
+113;Chen;Wei;Li;1993-02-28;2021-11-11;China;Cybercrime;Green;Dragon;Beijing;168;62;1;0
+114;Ahmed;Said;Mansour;1984-08-14;2022-07-22;Turkey;Smuggling;Red;Bazaar;Istanbul;181;84.5;1;0
+115;Sofia;Ines;Pereira;1991-05-20;2023-10-10;Portugal;Fraud;Yellow;Fado;Lisbon;163;54;2;1
+116;Igor;Dmitrievich;Volkov;1979-12-15;2020-01-01;Poland;Robbery;Red;Bear;Warsaw;188;110;1;0
+117;Kim;Min;Jun;1998-03-03;2024-05-05;South Korea;Forgery;Blue;K-Pop;Seoul;174;68;1;0
+118;Diego;Armando;Silva;1983-10-10;2023-06-30;Brazil;Narcotics;Red;Maradona;Rio;172;77;1;1
+119;Anna;Bella;Smith;1994-01-01;2022-02-02;Canada;Theft;Green;Snow;Toronto;167;58;1;0
+120;Mikhail;Yuryevich;Lermont;1960-10-15;2021-09-12;Ukraine;Homicide;Red;Poet;Odesa;179;81;0;0
+121;Ivan;Andriyovych;Levenko;1999-01-01;2024-06-01;Ukraine;Resistance;Red;Providnyk;Munich;175;70;1;0
