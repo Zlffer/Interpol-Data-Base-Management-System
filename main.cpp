@@ -27,14 +27,14 @@ vector<string> getTrigrams(string text) {
 }
 
 
-enum LifeStatus { 
-    DEAD = 0, 
-    ALIVE = 1, 
-    UNKNOWN = 2 
+enum LifeStatus {
+    DEAD = 0,
+    ALIVE = 1,
+    UNKNOWN = 2
 };
 
 class Person {
-protected: 
+protected:
     string firstName, middleName, lastName;
     string birthDate, citizenship;
 
@@ -45,20 +45,20 @@ public:
 
     virtual ~Person() {}
 
-    string getFirstName() const { 
-        return firstName; 
+    string getFirstName() const {
+        return firstName;
     }
-    string getMiddleName() const { 
-        return middleName; 
+    string getMiddleName() const {
+        return middleName;
     }
-    string getLastName() const { 
-        return lastName; 
+    string getLastName() const {
+        return lastName;
     }
-    string getCitizenship() const { 
-        return citizenship; 
+    string getCitizenship() const {
+        return citizenship;
     }
-    string getBirthDate() const { 
-        return birthDate; 
+    string getBirthDate() const {
+        return birthDate;
     }
 
     virtual string toFullString() const {
@@ -67,7 +67,7 @@ public:
 };
 
 class Criminal : public Person {
-private: 
+private:
     int id;
     string crimeDate, crimeType, noticeColor, alias, lastKnownLocation;
     double Height, Weight;
@@ -85,32 +85,32 @@ public:
         status = static_cast<LifeStatus>(statusValue);
     }
 
-    int getId() const { 
-        return id; 
+    int getId() const {
+        return id;
     }
-    string getCrimeDate() const { 
-        return crimeDate; 
+    string getCrimeDate() const {
+        return crimeDate;
     }
-    string getCrimeType() const { 
-        return crimeType; 
+    string getCrimeType() const {
+        return crimeType;
     }
     string getNoticeColor() const {
         return noticeColor;
     }
-    string getAlias() const { 
-        return alias; 
+    string getAlias() const {
+        return alias;
     }
     string getLastKnownLocation() const {
-        return lastKnownLocation; 
+        return lastKnownLocation;
     }
-    double getHeight() const { 
-        return Height; 
+    double getHeight() const {
+        return Height;
     }
-    double getWeight() const { 
-        return Weight; 
+    double getWeight() const {
+        return Weight;
     }
-    LifeStatus getStatus() const { 
-        return status; 
+    LifeStatus getStatus() const {
+        return status;
     }
     bool getIsArrested() const {
         return isArrested;
@@ -125,17 +125,17 @@ public:
         }
     }
 
-    void setNoticeColor(string color) { 
-        noticeColor = color; 
+    void setNoticeColor(string color) {
+        noticeColor = color;
     }
-    void setLastKnownLocation(string loc) { 
-        lastKnownLocation = loc; 
+    void setLastKnownLocation(string loc) {
+        lastKnownLocation = loc;
     }
-    void setStatus(int s) { 
-        status = static_cast<LifeStatus>(s); 
+    void setStatus(int s) {
+        status = static_cast<LifeStatus>(s);
     }
-    void setIsArrested(bool a) { 
-        isArrested = a; 
+    void setIsArrested(bool a) {
+        isArrested = a;
     }
 
     string toFullString() const override {
@@ -163,13 +163,13 @@ public:
 };
 
 
-enum CommandType { 
-    GET_ALL, 
-    SEARCH, 
-    INRANGE, 
-    ADD,    
+enum CommandType {
+    GET_ALL,
+    SEARCH,
+    INRANGE,
+    ADD,
     UPDATE,
-    UNKNOWN_CMD 
+    UNKNOWN_CMD
 };
 
 CommandType getCommandType(string cmd) {
@@ -204,10 +204,10 @@ struct SearchQuery {
     int status = -1;
     int arrestedStatus = -1;
 
-    double threshold = 0.5; 
+    double threshold = 0.5;
 
     bool isMatch(const Criminal& c) const {
-        
+
         if (!firstName.empty() && c.getSimilarityScore(c.getFirstName(), firstName) < threshold) {
             return false;
         }
@@ -262,10 +262,10 @@ struct SearchQuery {
         return true;
     }
 };
-    
+
 vector<Criminal> loadDatabase() {
     vector<Criminal> db;
-    
+
     ifstream file("database.txt");
     if (!file.is_open()) {
         ofstream outputFile("output.txt");
@@ -295,7 +295,7 @@ vector<Criminal> loadDatabase() {
 
 
 int main() {
-    
+
     ifstream inputFile("input.txt");
     if (!inputFile.is_open()) {
         ofstream outputFile("output.txt");
@@ -323,34 +323,34 @@ int main() {
         SearchQuery query;
 
         while (ss >> fieldName >> fieldValue) {
-            if (fieldName == "ID") 
+            if (fieldName == "ID")
                 query.id = stoi(fieldValue);
-            else if (fieldName == "FIRSTNAME") 
+            else if (fieldName == "FIRSTNAME")
                 query.firstName = fieldValue;
-            else if (fieldName == "MIDDLENAME") 
+            else if (fieldName == "MIDDLENAME")
                 query.middleName = fieldValue;
-            else if (fieldName == "LASTNAME") 
+            else if (fieldName == "LASTNAME")
                 query.lastName = fieldValue;
-            else if (fieldName == "BIRTHDATE") 
+            else if (fieldName == "BIRTHDATE")
                 query.birthDate = fieldValue;
-            else if (fieldName == "CITIZENSHIP") 
+            else if (fieldName == "CITIZENSHIP")
                 query.citizenship = fieldValue;
 
 
-            else if (fieldName == "CRIMEDATE") 
+            else if (fieldName == "CRIMEDATE")
                 query.crimeDate = fieldValue;
-            else if (fieldName == "CRIMETYPE") 
+            else if (fieldName == "CRIMETYPE")
                 query.crimeType = fieldValue;
-            else if (fieldName == "NOTICECOLOR") 
+            else if (fieldName == "NOTICECOLOR")
                 query.noticeColor = fieldValue;
-            else if (fieldName == "ALIAS") 
+            else if (fieldName == "ALIAS")
                 query.alias = fieldValue;
-            else if (fieldName == "LOCATION") 
+            else if (fieldName == "LOCATION")
                 query.lastKnownLocation = fieldValue;
-            else if (fieldName == "WEIGHT") 
-                query.weight = stod(fieldValue); 
-            else if (fieldName == "HEIGHT") 
-                query.height = stod(fieldValue); 
+            else if (fieldName == "WEIGHT")
+                query.weight = stod(fieldValue);
+            else if (fieldName == "HEIGHT")
+                query.height = stod(fieldValue);
             else if (fieldName == "STATUS")
                 query.status = stoi(fieldValue);
             else if (fieldName == "ISARRESTED")
@@ -419,6 +419,7 @@ int main() {
                 dbFile << rowData;
                 dbFile.close();
                 outputFile << "SUCCESS: Record added" << endl;
+                return 0;
             }
             else {
                 outputFile << "ERROR: Access denied" << endl;
@@ -432,16 +433,48 @@ int main() {
         string cmd, fieldName, newValue;
         int targetId;
 
-        ss >> cmd >> targetId >> fieldName >> newValue;
+        ss >> cmd >> targetId >> fieldName;
+        getline(ss, newValue);
+
+        if (!newValue.empty() && newValue[0] == ' ')
+            newValue.erase(0, 1);
 
         bool found = false;
         for (auto& c : database) {
             if (c.getId() == targetId) {
                 found = true;
-                if (fieldName == "NOTICECOLOR") c.setNoticeColor(newValue);
-                else if (fieldName == "LOCATION") c.setLastKnownLocation(newValue);
-                else if (fieldName == "STATUS") c.setStatus(stoi(newValue));
-                else if (fieldName == "ISARRESTED") c.setIsArrested(stoi(newValue) == 1);
+                if (fieldName == "NOTICECOLOR") 
+                    c.setNoticeColor(newValue);
+                else if (fieldName == "LOCATION") 
+                    c.setLastKnownLocation(newValue);
+                else if (fieldName == "STATUS") {
+                    try {
+                        int s = stoi(newValue);
+                        if (s < 0 || s > 2) {
+                            outputFile << "ERROR: STATUS must be 0,1,2" << endl;
+                            return 0;
+                        }
+                        c.setStatus(s);
+                    }
+                    catch (...) {
+                        outputFile << "ERROR: STATUS must be numeric" << endl;
+                        return 0;
+                    }
+                }
+                else if (fieldName == "ISARRESTED") {
+                    try {
+                        int a = stoi(newValue);
+                        if (a != 0 && a != 1) {
+                            outputFile << "ERROR: ISARRESTED must be 0 or 1" << endl;
+                            return 0;
+                        }
+                        c.setIsArrested(a == 1);
+                    }
+                    catch (...) {
+                        outputFile << "ERROR: ISARRESTED must be numeric" << endl;
+                        return 0;
+                    }
+                }
                 break;
             }
         }
@@ -456,10 +489,15 @@ int main() {
                     << c.getWeight() << ";" << (int)c.getStatus() << ";" << (c.getIsArrested() ? 1 : 0) << endl;
             }
             dbFile.close();
+
             outputFile << "SUCCESS: Record updated" << endl;
+            outputFile.close();
+            return 0;
         }
         else {
             outputFile << "ERROR: ID not found" << endl;
+            outputFile.close();
+            return 0;
         }
         break;
     }
