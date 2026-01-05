@@ -6,7 +6,7 @@ import os
 class InterpolGUI:
     def __init__(self, root):
         self.root = root
-        self.root.title("INTERPOL Global Intelligence System v1.5")
+        self.root.title("INTERPOL Global Intelligence System v1.1")
         
         try:
             self.root.state('zoomed') 
@@ -15,7 +15,7 @@ class InterpolGUI:
             
         self.root.configure(bg="#1a1a1a")
 
-        self.exe_path = "TermPaperOOPcpp.exe"
+        self.exe_path = "IDBIScpp.exe"
         
         self.field_map = [
             ("ID", "ID"), ("First Name", "FIRSTNAME"), ("Middle Name", "MIDDLENAME"),
@@ -188,4 +188,5 @@ class InterpolGUI:
         tk.Button(win, text="APPLY", bg="#8e44ad", fg="white", width=20, command=run).pack(pady=20)
 
 if __name__ == "__main__":
+
     root = tk.Tk(); app = InterpolGUI(root); root.mainloop()
